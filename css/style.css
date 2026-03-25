@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: #fff;
+}
+.logo {
+  padding: 15px 10px;
+}
+
+.address {
+  padding: 0 15px;
+}
+
+.address p {
+  font-size: 12px;
+}
+
+.search-box {
+  background: #f1f1f1;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+
+.login-text {
+  cursor: pointer;
+}
+.cart-btn {
+  background: #d5d6d5;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  display: flex;
+  gap: 5px;
+}
+
+/* Banner */
+.banner {
+  border-radius: 15px;
+  height: 200px;
+}
+
+/* Small banners */
+.small-banner {
+  border-radius: 12px;
+  padding: 15px;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: 500;
+}
+.banner1 {
+  background: #00a8a8;
+  color: #fff;
+}
+.banner2 {
+  background: #f4b400;
+  color: #fff;
+}
+.banner3 {
+  background: #eaeaea;
+}
+
+/* Categories */
+.category {
+  text-align: center;
+}
+.category img {
+  width: 120px;
+}
+
+
+/* Product Card */
+.product-card {
+  font-size: 12px;
+  position: relative;
+  height: 250px;
+}
+.product-card img {
+  width: 100%;
+  height: 110px;
+  object-fit: contain;
+}
+.time-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: #f1f1f1;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+.product-title {
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.card-bottom {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  right: 10px;
+}
+.product-desc {
+  color: #777;
+  font-size: 11px;
+}
+.price {
+  font-weight: 600;
+}
+.old-price {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 11px;
+}
+
+.add-btn {
+  border: 1px solid green;
+  color: green;
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: transparent;
+}
+
+/* Footer */
+.footer {
+  background: #f5f5f5;
+  padding: 40px 0;
+  font-size: 14px;
+  color: #555;
+}
+.footer-title {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+.footer p {
+  margin: 4px 0;
+  cursor: pointer;
+}
+.footer p:hover {
+  color: #000;
+}
+.footer-middle {
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+}

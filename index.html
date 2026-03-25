@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blinkit Clone</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar border-bottom">
+    <div class="container-fluid d-flex align-items-center">
+      <div class="logo me-4 border-end d-md-block d-none">
+        <img src="assets/images/download.svg" alt="">
+      </div>
+
+      <div class="address d-flex flex-column me-4 d-lg-block d-none">
+        <span class="fw-bold fs-5">Delivery in 8 mins</span>
+        <p class="text-black-50"> Gopalpura Bypass, Tonk Road, Jaipur </p>
+      </div>
+
+      <div class="flex-grow-1 me-4 d-flex align-items-center gap-2 search-box">
+        <i class="fas fa-search"></i>
+        <input type="text" class="w-100 border-0 p-1 bg-transparent" placeholder='Search "chips"'>
+      </div>
+
+      <div class="d-flex align-items-center gap-3 mt-md-0 mt-3 ">
+        <span class="login-text">Login</span>
+        <button class="cart-btn text-white fw-bold">
+          <i class="fa fa-shopping-cart"></i> My Cart
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-3">
+
+    <!-- Banner -->
+    <div class="banner mb-3 d-md-block d-none">
+      <img src="assets/images/imgi_1_Frame-1437256605-2-2.jpg" class="h-100 w-100" alt="">
+
+    </div>
+
+    <!-- Small banners -->
+    <div class="row g-3 mb-4">
+      <div class="col-md-4">
+        <img src="assets/images/imgi_2_pharmacy-WEB.jpg" class="w-100 h-100" alt="">
+      </div>
+      <div class="col-md-4">
+        <img src="assets/images/imgi_3_pet_crystal_WEB-1.png" class="w-100 h-100" alt="">
+
+      </div>
+      <div class="col-md-4">
+        <img src="assets/images/imgi_4_baby_crystal_WEB-1.png" class="w-100 h-100" alt="">
+
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <div class="row text-center mb-4">
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_5_paan-corner_web.png">
+        </div>
+      </div>
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_6_Slice-2_10.png">
+        </div>
+      </div>
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_7_Slice-3_9.png">
+        </div>
+      </div>
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_8_Slice-4_9.png">
+        </div>
+      </div>
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_9_Slice-5_4.png">
+        </div>
+      </div>
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_10_Slice-6_5.png">
+        </div>
+      </div>
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_11_Slice-7_3.png">
+        </div>
+      </div>
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_12_Slice-8_4.png">
+        </div>
+      </div>
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_13_Slice-7-1_0.png">
+        </div>
+      </div>
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_14_Slice-10.png">
+        </div>
+      </div>
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_15_Slice-11.png">
+        </div>
+      </div>
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_16_Slice-12.png">
+        </div>
+      </div>
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_17_Slice-13.png">
+        </div>
+      </div>
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_18_Slice-14.png">
+        </div>
+      </div>
+      <div class="col">
+        <div class="category"><img src="assets/images/imgi_19_Slice-15.png">
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Products -->
+    <h5>Dairy, Bread & Eggs</h5>
+    <div class="row g-3">
+      <div class="col-md-2 col-6">
+        <div class="product-card border rounded-3 p-2 bg-white">
+          <img src="assets/images/imgi_25_8f8a93dc-db44-498f-9fae-81ab0ff658da.png">
+          <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+          <p class="product-title">Cacao Almond & Berry Rocks</p>
+          <p class="product-desc">1 L</p>
+          <div class="d-flex justify-content-between card-bottom">
+            <div>
+              <span class="price">₹54</span>
+              <span class="old-price">₹60</span>
+            </div>
+            <button class="add-btn">ADD</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-6">
+        <div class="product-card border rounded-3 p-2 bg-white">
+          <img src="assets/images/imgi_27_076a5684-8206-48cc-b730-e1c7fe05e5df.png">
+          <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+          <p class="product-title"> Sugar Free Cacao Almond & Berry Rocks</p>
+          <p class="product-desc">1 L</p>
+          <div class="d-flex justify-content-between card-bottom">
+            <div>
+              <span class="price">₹54</span>
+              <span class="old-price">₹60</span>
+            </div>
+            <button class="add-btn">ADD</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-2 col-6">
+        <div class="product-card border rounded-3 p-2 bg-white">
+          <img src="assets/images/imgi_28_c65283d2-7e14-4a19-9c71-aa83287552d9.png">
+          <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+          <p class="product-title">Old Hill Red Cheddar Cheese </p>
+          <p class="product-desc">1 L</p>
+          <div class="d-flex justify-content-between card-bottom">
+            <div>
+              <span class="price">₹54</span>
+              <span class="old-price">₹60</span>
+            </div>
+            <button class="add-btn">ADD</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-6">
+        <div class="product-card border rounded-3 p-2 bg-white">
+          <img src="assets/images/imgi_29_3c202ae1-62b7-4789-8876-4800783351b5.png">
+          <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+          <p class="product-title">Kraft Parmesan Cheese</p>
+          <p class="product-desc">1 L</p>
+          <div class="d-flex justify-content-between card-bottom">
+            <div>
+              <span class="price">₹54</span>
+              <span class="old-price">₹60</span>
+            </div>
+            <button class="add-btn">ADD</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-6">
+        <div class="product-card border rounded-3 p-2 bg-white">
+          <img src="assets/images/imgi_30_09e174b5-ddf8-4fa2-94fe-54de2489b747.png">
+          <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+          <p class="product-title">Suger Free Eggless Chocolate Cake</p>
+          <p class="product-desc">1 L</p>
+          <div class="d-flex justify-content-between card-bottom">
+            <div>
+              <span class="price">₹54</span>
+              <span class="old-price">₹60</span>
+            </div>
+            <button class="add-btn">ADD</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-6">
+        <div class="product-card border rounded-3 p-2 bg-white">
+          <img src="assets/images/imgi_31_a8f24623-3f37-4ae1-9895-60c5b24b86ef.png">
+          <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+          <p class="product-title">Conds And Dry Fruits</p>
+          <p class="product-desc">1 L</p>
+          <div class="d-flex justify-content-between card-bottom">
+            <div>
+              <span class="price">₹54</span>
+              <span class="old-price">₹60</span>
+            </div>
+            <button class="add-btn">ADD</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-6">
+        <div class="product-card border rounded-3 p-2 bg-white">
+          <img src="assets/images/imgi_32_161227ca-a7d6-433a-98ef-ebae96535f1e.png">
+          <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+          <p class="product-title">Moms Colors</p>
+          <p class="product-desc">1 L</p>
+          <div class="d-flex justify-content-between card-bottom">
+            <div>
+              <span class="price">₹54</span>
+              <span class="old-price">₹60</span>
+            </div>
+            <button class="add-btn">ADD</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-6">
+        <div class="product-card border rounded-3 p-2 bg-white">
+          <img src="assets/images/imgi_33_45d1fa15-a996-4dd8-b701-4ea99fec93f7.png">
+          <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+          <p class="product-title">Stash Pro Daily Essentials</p>
+          <p class="product-desc">1 L</p>
+          <div class="d-flex justify-content-between card-bottom">
+            <div>
+              <span class="price">₹54</span>
+              <span class="old-price">₹60</span>
+            </div>
+            <button class="add-btn">ADD</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-6">
+        <div class="product-card border rounded-3 p-2 bg-white">
+          <img src="assets/images/imgi_34_08fc577f-5578-47c3-82fe-b8a07440a74e.png">
+          <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+          <p class="product-title">Nicofree</p>
+          <p class="product-desc">1 L</p>
+          <div class="d-flex justify-content-between card-bottom">
+            <div>
+              <span class="price">₹54</span>
+              <span class="old-price">₹60</span>
+            </div>
+            <button class="add-btn">ADD</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-6">
+        <div class="product-card border rounded-3 p-2 bg-white">
+          <img src="assets/images/imgi_36_1eae9060-c109-4621-8f5c-d153c00dd64f.png">
+          <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+          <p class="product-title">Stash Pro Daily Essentials</p>
+          <p class="product-desc">1 L</p>
+          <div class="d-flex justify-content-between card-bottom">
+            <div>
+              <span class="price">₹54</span>
+              <span class="old-price">₹60</span>
+            </div>
+            <button class="add-btn">ADD</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-6">
+        <div class="product-card border rounded-3 p-2 bg-white">
+          <img src="assets/images/imgi_37_1474793c-a59c-4ce6-8f32-7b13f8e9ca8c.png">
+          <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+          <p class="product-title">Volet</p>
+          <p class="product-desc">1 L</p>
+          <div class="d-flex justify-content-between card-bottom">
+            <div>
+              <span class="price">₹54</span>
+              <span class="old-price">₹60</span>
+            </div>
+            <button class="add-btn">ADD</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-6">
+        <div class="product-card border rounded-3 p-2 bg-white">
+          <img src="assets/images/imgi_38_fc153e5c-be97-4142-848e-a88e3233efc0.png">
+          <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+          <p class="product-title">TRP</p>
+          <p class="product-desc">1 L</p>
+          <div class="d-flex justify-content-between card-bottom">
+            <div>
+              <span class="price">₹54</span>
+              <span class="old-price">₹60</span>
+            </div>
+            <button class="add-btn">ADD</button>
+          </div>
+        </div>
+      </div>
+
+
+
+    </div>
+
+
+
+    <!-- Candies -->
+    <div class="mt-5">
+      <div class="d-flex justify-content-between">
+        <h5>Candies & Gums</h5>
+        <span class="see-all">see all</span>
+      </div>
+
+      <div class="row g-3 mb-3">
+        <div class="col-md-2 col-6">
+          <div class="product-card border rounded-3 p-2 bg-white">
+            <img src="assets/images/imgi_53_feff0546-bbcd-40c6-b710-cc93dff833d4.png">
+            <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+            <p class="product-title">Banarasi Paan</p>
+            <p class="product-desc">1 L</p>
+            <div class="d-flex justify-content-between card-bottom">
+              <div>
+                <span class="price">₹54</span>
+                <span class="old-price">₹60</span>
+              </div>
+              <button class="add-btn">ADD</button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-md-2 col-6">
+          <div class="product-card border rounded-3 p-2 bg-white">
+            <img src="assets/images/imgi_54_d4e1cd0c-b54a-41d0-a884-642844e445fc.png">
+            <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+            <p class="product-title">Mountain Freeze</p>
+            <p class="product-desc">1 L</p>
+            <div class="d-flex justify-content-between card-bottom">
+              <div>
+                <span class="price">₹54</span>
+                <span class="old-price">₹60</span>
+              </div>
+              <button class="add-btn">ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-2 col-6">
+          <div class="product-card border rounded-3 p-2 bg-white">
+            <img src="assets/images/imgi_55_a53c3639-417c-4cbe-80b2-79ebd53c6c96.png">
+            <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+            <p class="product-title">Anardana Goli</p>
+            <p class="product-desc">1 L</p>
+            <div class="d-flex justify-content-between card-bottom">
+              <div>
+                <span class="price">₹54</span>
+                <span class="old-price">₹60</span>
+              </div>
+              <button class="add-btn">ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-2 col-6">
+          <div class="product-card border rounded-3 p-2 bg-white">
+            <img src="assets/images/imgi_56_84b4444f-a947-43bd-b82d-974d26e10670.png">
+            <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+            <p class="product-title">Mango Slice</p>
+            <p class="product-desc">1 L</p>
+            <div class="d-flex justify-content-between card-bottom">
+              <div>
+                <span class="price">₹54</span>
+                <span class="old-price">₹60</span>
+              </div>
+              <button class="add-btn">ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-2 col-6">
+          <div class="product-card border rounded-3 p-2 bg-white">
+            <img src="assets/images/imgi_57_6e295473-6bfd-4ad6-b0e3-ffd993167ec9.png">
+            <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+            <p class="product-title">Surili Culcutta</p>
+            <p class="product-desc">1 L</p>
+            <div class="d-flex justify-content-between card-bottom">
+              <div>
+                <span class="price">₹54</span>
+                <span class="old-price">₹60</span>
+              </div>
+              <button class="add-btn">ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-2 col-6">
+          <div class="product-card border rounded-3 p-2 bg-white">
+            <img src="assets/images/imgi_58_e55cbfe9-bd3f-427a-b9d3-35854d47cb82.png">
+            <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+            <p class="product-title">Aplam Chaplam</p>
+            <p class="product-desc">1 L</p>
+            <div class="d-flex justify-content-between card-bottom">
+              <div>
+                <span class="price">₹54</span>
+                <span class="old-price">₹60</span>
+              </div>
+              <button class="add-btn">ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-2 col-6">
+          <div class="product-card border rounded-3 p-2 bg-white">
+            <img src="assets/images/imgi_59_2f00f451-ec5a-40a3-b50a-47289a493ccd.png">
+            <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+            <p class="product-title">Paan Shots</p>
+            <p class="product-desc">1 L</p>
+            <div class="d-flex justify-content-between card-bottom">
+              <div>
+                <span class="price">₹54</span>
+                <span class="old-price">₹60</span>
+              </div>
+              <button class="add-btn">ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-2 col-6">
+          <div class="product-card border rounded-3 p-2 bg-white">
+            <img src="assets/images/imgi_60_41096594-6517-4e63-86a0-d768720bc149.png">
+            <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+            <p class="product-title">Vella Bita</p>
+            <p class="product-desc">1 L</p>
+            <div class="d-flex justify-content-between card-bottom">
+              <div>
+                <span class="price">₹54</span>
+                <span class="old-price">₹60</span>
+              </div>
+              <button class="add-btn">ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-2 col-6">
+          <div class="product-card border rounded-3 p-2 bg-white">
+            <img src="assets/images/imgi_61_a553dc19-e13d-4378-ad2a-d6703b1a607a.png">
+            <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+            <p class="product-title">Tender Coconut Butter</p>
+            <p class="product-desc">1 L</p>
+            <div class="d-flex justify-content-between card-bottom">
+              <div>
+                <span class="price">₹54</span>
+                <span class="old-price">₹60</span>
+              </div>
+              <button class="add-btn">ADD</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-2 col-6">
+          <div class="product-card border rounded-3 p-2 bg-white">
+            <img src="assets/images/imgi_62_e50b27ac-9c47-4fa4-bfd4-067e675b1240.png">
+            <div class="time-badge"><i class="fa fa-clock"></i> 8 MINS</div>
+            <p class="product-title">Signature</p>
+            <p class="product-desc">1 L</p>
+            <div class="d-flex justify-content-between card-bottom">
+              <div>
+                <span class="price">₹54</span>
+                <span class="old-price">₹60</span>
+              </div>
+              <button class="add-btn">ADD</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container"> 
+      <div class="row"> 
+        <div class="col-md-3">
+          <h6 class="footer-title">Useful Links</h6>
+          <div class="row">
+            <div class="col-6">
+              <p>Blog</p>
+              <p>Privacy</p>
+              <p>Terms</p>
+              <p>FAQs</p>
+              <p>Security</p>
+              <p>Contact</p>
+            </div>
+            <div class="col-6">
+              <p>Partner</p>
+              <p>Franchise</p>
+              <p>Seller</p>
+              <p>Warehouse</p>
+              <p>Deliver</p>
+              <p>Resources</p>
+            </div>
+          </div>
+        </div> 
+        <div class="col-md-9">
+          <div class="d-flex justify-content-between align-items-center">
+            <h6 class="footer-title">Categories</h6> <span class="see-all">see all</span>
+          </div>
+          <div class="row mt-3">
+            <div class="col-md-3 col-6">
+              <p>Vegetables & Fruits</p>
+              <p>Cold Drinks & Juices</p>
+              <p>Bakery & Biscuits</p>
+              <p>Dry Fruits, Masala & Oil</p>
+              <p>Paan Corner</p>
+              <p>Pharma & Wellness</p>
+              <p>Personal Care</p>
+              <p>Kitchen & Dining</p>
+              <p>Stationery Needs</p>
+              <p>Print Store</p>
+            </div>
+            <div class="col-md-3 col-6">
+              <p>Dairy & Breakfast</p>
+              <p>Instant & Frozen Food</p>
+              <p>Sweet Tooth</p>
+              <p>Sauces & Spreads</p>
+              <p>Organic & Premium</p>
+              <p>Cleaning Essentials</p>
+              <p>Pet Care</p>
+              <p>Fashion & Accessories</p>
+              <p>Books</p>
+              <p>E-Gift Cards</p>
+            </div>
+            <div class="col-md-3 col-6">
+              <p>Munchies</p>
+              <p>Tea, Coffee & Milk Drinks</p>
+              <p>Atta, Rice & Dal</p>
+              <p>Chicken, Meat & Fish</p>
+              <p>Baby Care</p>
+              <p>Home Furnishing & Decor</p>
+              <p>Beauty & Cosmetics</p>
+              <p>Electronics & Electricals</p>
+              <p>Toys & Games</p>
+              <p>Rakhi Gifts</p>
+            </div>
+          </div>
+        </div>
+      </div> <!-- Middle Section -->
+      <div class="footer-middle d-flex justify-content-between align-items-center flex-wrap mt-4"> <small>© Blink
+          Commerce Private Limited, 2016–2026</small> <!-- App Buttons -->
+        <div class="download-app"> <span class="me-2">Download App</span> <img
+            src="assets/images/imgi_73_d61019073b700ca49d22.png" height="35"> <img
+            src="assets/images/imgi_74_8ed033800ea38f24c4f0.png" height="35"> </div>
+        <!-- Social Icons -->
+        <div class="social-icons"> <i class="fab fa-facebook-f"></i> <i class="fab fa-x-twitter"></i> <i
+            class="fab fa-instagram"></i> <i class="fab fa-linkedin-in"></i> <i class="fab fa-youtube"></i> </div>
+      </div> <!-- Bottom Disclaimer -->
+      <p class="footer-bottom mt-3"> “Blinkit” is owned & managed by "Blink Commerce Private Limited" and is not
+        related, linked or interconnected in whatsoever manner or nature, to “GROFFR.COM” which is a real estate
+        services business operated by “Redstone Consultancy Services Private Limited”. </p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
